@@ -1,0 +1,85 @@
+{
+  "users": [
+    {
+      "id": "admin-1",
+      "name": "Ajay Sir",
+      "email": "fq10826@gmail.com",
+      "password": "2008",
+      "role": "admin",
+      "isActive": true,
+      "createdAt": "2026-05-26T15:01:03.793Z",
+      "updatedAt": "2026-05-26T15:43:37.938Z"
+    },
+    {
+      "id": "student-1",
+      "name": "Rahul Singh",
+      "email": "student@sukla.com",
+      "password": "password",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-05-26T15:01:03.794Z"
+    }
+  ],
+  "courses": [
+    {
+      "id": "course-1",
+      "title": "3.0 Job Ready AI Powered Cohort: Web Dev + DSA + Gen-AI",
+      "description": "Build real scalable products used by thousands of users. Learn AI engineering, full stack development, DevOps, and more.",
+      "price": 8999,
+      "originalPrice": 17998,
+      "duration": "7 Months",
+      "instructor": "Ajay Sir",
+      "thumbnail": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=800",
+      "isActive": true,
+      "createdAt": "2026-05-26T15:01:03.794Z"
+    },
+    {
+      "id": "course-2",
+      "title": "Data Science & Machine Learning Pro",
+      "description": "Master Python, Pandas, TensorFlow, and deploy real machine learning models in production.",
+      "price": 7999,
+      "originalPrice": 15998,
+      "duration": "6 Months",
+      "instructor": "Data Team",
+      "thumbnail": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800",
+      "isActive": true,
+      "createdAt": "2026-05-26T15:01:03.794Z"
+    },
+    {
+      "id": "course-3",
+      "title": "UI/UX & Graphic Design Bootcamp",
+      "description": "Create stunning user interfaces and experiences using Figma, Adobe XD, and Framer.",
+      "price": 5999,
+      "originalPrice": 11998,
+      "duration": "4 Months",
+      "instructor": "Design Team",
+      "thumbnail": "https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=800",
+      "isActive": true,
+      "createdAt": "2026-05-26T15:01:03.794Z"
+    },
+    {
+      "id": "course-1779812396183",
+      "title": "uyg8tg87fg7fv7",
+      "description": "wtwhwwwwwh",
+      "price": 5000,
+      "originalPrice": 9500,
+      "duration": "6 hours",
+      "instructor": "Farahan qureshi",
+      "thumbnail": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=800",
+      "isActive": true,
+      "createdAt": "2026-05-26T16:19:56.188Z",
+      "updatedAt": "2026-05-26T16:19:56.188Z"
+    }
+  ],
+  "enrollments": [],
+  "notices": [
+    {
+      "id": "notice-1",
+      "title": "Welcome to Academy",
+      "content": "Platform is live now.",
+      "author": "Admin",
+      "date": "2026-05-26T15:01:03.794Z",
+      "createdAt": "2026-05-26T15:01:03.794Z"
+    }
+  ]
+}

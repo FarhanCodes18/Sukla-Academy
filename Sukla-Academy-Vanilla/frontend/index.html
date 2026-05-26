@@ -1,0 +1,1277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sukla Digital Academy - Learn AI, Web Development & DSA</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Swiper CSS (CDN) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <!-- ==================== VIEW 1: LANDING PAGE ==================== -->
+    <div id="landing-page-view" class="app-view">
+        <!-- Navigation Bar -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo" onclick="navigateTo('/')">
+                    <img src="image.png" alt="Logo" class="logo-img">
+                    <span class="logo-text">SUKLA<span class="logo-accent">DIGITAL</span></span>
+                </div>
+                <div class="nav-links hidden-mobile">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#about" class="nav-link">Founder</a>
+                    <a href="#courses" class="nav-link">Programs</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+                <div class="nav-buttons">
+                    <button class="btn-login hidden-mobile" onclick="openAuthModal('login')">Log In</button>
+                    <button class="btn-enroll" onclick="openAuthModal('signup')">Enroll Now</button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Home / Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="swiper hero-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="slider-image" style="background-image: url('https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=2070')"></div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="slider-image" style="background-image: url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=2070')"></div>
+                    </div>
+                </div>
+                <div class="hero-overlay"></div>
+            </div>
+
+            <div class="hero-content">
+                <div class="hero-badge animate-pulse">
+                    <span class="badge-dot"></span>
+                    <span class="badge-text">Premium EdTech Platform 2026</span>
+                </div>
+                <h1 class="hero-title">
+                    Master Code. <br>
+                    <span class="text-gradient">Build The Future.</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Experience the world's most advanced AI-powered learning environment. Industry-vetted curriculum, DRM-protected content, and cinematic learning.
+                </p>
+                <div class="hero-ctas">
+                    <button class="btn-primary" onclick="scrollToSection('courses')">
+                        Explore Programs <i data-lucide="arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Alumni / Companies Marquee -->
+        <div class="companies-section">
+            <p class="companies-label">Alumni Placed At Top Tech Giants</p>
+            <div class="marquee-container">
+                <div class="marquee-track">
+                    <!-- Original logos -->
+                    <div class="company-logo-wrapper"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google"></div>
+                    <div class="company-logo-wrapper"><img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg" alt="Microsoft"></div>
+                    <div class="company-logo-wrapper"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon"></div>
+                    <div class="company-logo-wrapper"><img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix"></div>
+                    <div class="company-logo-wrapper"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Meta_Platforms_Inc._logo.svg" alt="Meta"></div>
+                    <div class="company-logo-wrapper"><img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Spotify_logo_with_text.svg" alt="Spotify"></div>
+                    <!-- Cloned for loop -->
+                    <div class="company-logo-wrapper"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google"></div>
+                    <div class="company-logo-wrapper"><img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg" alt="Microsoft"></div>
+                    <div class="company-logo-wrapper"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon"></div>
+                    <div class="company-logo-wrapper"><img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix"></div>
+                    <div class="company-logo-wrapper"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Meta_Platforms_Inc._logo.svg" alt="Meta"></div>
+                    <div class="company-logo-wrapper"><img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Spotify_logo_with_text.svg" alt="Spotify"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Founder / About Section -->
+        <section id="about" class="about-section">
+            <div class="about-bg-text">AJAY SHUKLA</div>
+            <div class="about-container">
+                <div class="about-image-side">
+                    <div class="glass-panel image-frame">
+                        <div class="founder-image-wrapper">
+                            <img src="founder.png" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80';" alt="Founder Ajay Shukla">
+                            <div class="founder-gradient-overlay"></div>
+                            <div class="floating-badge glass-panel animate-float">
+                                <div class="badge-icon"><i data-lucide="crown"></i></div>
+                                <div>
+                                    <p class="badge-title">Ex-Tech Lead</p>
+                                    <p class="badge-subtitle">Top MNC</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text-side">
+                    <div class="badge-tag">
+                        <i data-lucide="star"></i>
+                        <span>The Visionary</span>
+                    </div>
+                    <h2 class="about-title">Meet <span class="text-gradient-blue">Ajay Shukla</span></h2>
+                    <p class="about-desc">
+                        With over a decade of software engineering excellence, Ajay Sir left his lucrative corporate career to solve a critical problem: the massive gap between traditional college education and real-world tech industry demands.
+                    </p>
+                    <blockquote class="founder-quote">
+                        <p class="quote-text">"We don't teach syntax. We architect problem solvers. Our goal is to build engineers who can lead, not just code."</p>
+                    </blockquote>
+                    <button class="btn-secondary" onclick="openAuthModal('signup')">Learn Under His Guidance</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="courses" class="courses-section">
+            <div class="courses-bg-text">SUKLA</div>
+            <div class="courses-lights">
+                <div class="light-orb light-orange animate-pulse"></div>
+                <div class="light-orb light-blue"></div>
+            </div>
+            <!-- Parallax Floating images -->
+            <div class="floating-bg-cards">
+                <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?q=80&w=200" class="floating-card c-1" alt="">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=200" class="floating-card c-2" alt="">
+                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=200" class="floating-card c-3" alt="">
+                <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=200" class="floating-card c-4" alt="">
+                <img src="https://images.unsplash.com/photo-1557838923-2985c318be48?q=80&w=200" class="floating-card c-5" alt="">
+            </div>
+
+            <div class="courses-container">
+                <div class="section-heading">
+                    <div class="badge-tag">
+                        <span>Premium Courses</span>
+                    </div>
+                    <h2 class="section-title">
+                        Transform Your Learning Journey Into A Career Breakthrough With <span class="text-gradient-orange">Sukla Digital Academy</span>
+                    </h2>
+                </div>
+                <!-- Dynamic courses container loaded via API -->
+                <div id="landing-courses-grid" class="courses-grid">
+                    <!-- Loaded dynamically in script.js -->
+                    <div class="loading-spinner"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section">
+            <div class="stats-grid-bg"></div>
+            <div class="stats-container">
+                <div class="stat-card glass-panel group">
+                    <h3 class="stat-number">5000+</h3>
+                    <p class="stat-label">Students Trained</p>
+                </div>
+                <div class="stat-card glass-panel group">
+                    <h3 class="stat-number">1200+</h3>
+                    <p class="stat-label">Successful Placements</p>
+                </div>
+                <div class="stat-card glass-panel group">
+                    <h3 class="stat-number">4.9/5</h3>
+                    <p class="stat-label">Average Ratings</p>
+                </div>
+                <div class="stat-card glass-panel group">
+                    <h3 class="stat-number">50+</h3>
+                    <p class="stat-label">Batches Completed</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="why-section">
+            <div class="why-container">
+                <div class="section-heading">
+                    <div class="badge-tag"><span>The Advantage</span></div>
+                    <h2 class="section-title">Why Choose <span class="text-gradient-orange">Sukla Digital Academy?</span></h2>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card glass-panel">
+                        <div class="feature-icon"><i data-lucide="briefcase"></i></div>
+                        <h3 class="feature-title">Live Projects</h3>
+                        <p class="feature-desc">Work on real-world industry applications from day one.</p>
+                    </div>
+                    <div class="feature-card glass-panel">
+                        <div class="feature-icon"><i data-lucide="brain-circuit"></i></div>
+                        <h3 class="feature-title">AI Powered Learning</h3>
+                        <p class="feature-desc">Personalized roadmaps and intelligent progress tracking.</p>
+                    </div>
+                    <div class="feature-card glass-panel">
+                        <div class="feature-icon"><i data-lucide="compass"></i></div>
+                        <h3 class="feature-title">Career Guidance</h3>
+                        <p class="feature-desc">1-on-1 mentorship to navigate your career path successfully.</p>
+                    </div>
+                    <div class="feature-card glass-panel">
+                        <div class="feature-icon"><i data-lucide="message-square"></i></div>
+                        <h3 class="feature-title">Interview Preparation</h3>
+                        <p class="feature-desc">Mock interviews and resume building with HR experts.</p>
+                    </div>
+                    <div class="feature-card glass-panel">
+                        <div class="feature-icon"><i data-lucide="award"></i></div>
+                        <h3 class="feature-title">Placement Assistance</h3>
+                        <p class="feature-desc">Direct referrals to top tech companies and startups.</p>
+                    </div>
+                    <div class="feature-card glass-panel">
+                        <div class="feature-icon"><i data-lucide="headset"></i></div>
+                        <h3 class="feature-title">24/7 Support</h3>
+                        <p class="feature-desc">Round-the-clock doubt clearing and community access.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Campus Gallery (Horizontal Marquee) -->
+        <section class="gallery-section">
+            <div class="gallery-heading">
+                <h2 class="gallery-title">
+                    How We Are Doing It Faster And <span class="text-orange">Better Than Others!</span>
+                </h2>
+                <p class="gallery-subtitle">
+                    A glimpse into our vibrant campus life, meetups, and real-world exposure that sets us apart.
+                </p>
+            </div>
+            <div class="gallery-marquee-wrapper">
+                <div class="gallery-marquee-track">
+                    <!-- Slides (repeated 3 times for infinite scroll) -->
+                    <!-- Slide set 1 -->
+                    <div class="gallery-card" onclick="openLightbox('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=800', 'Hackathon 2025', '48 hours of non-stop coding and innovation.')">
+                        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=800" alt="Hackathon">
+                        <div class="gallery-overlay"></div>
+                        <div class="gallery-expand-btn"><i data-lucide="arrow-up-right"></i></div>
+                        <div class="gallery-content">
+                            <div class="gallery-text-wrapper">
+                                <h3>Hackathon 2025</h3>
+                                <p>48 hours of non-stop coding and innovation.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-card" onclick="openLightbox('https://images.unsplash.com/photo-1523580494863-6f3031224c94?q=80&w=800', 'Meet And Greet', 'Open Conversations About Careers, Coding, and Real-World Engineering.')">
+                        <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?q=80&w=800" alt="Meet and Greet">
+                        <div class="gallery-overlay"></div>
+                        <div class="gallery-expand-btn"><i data-lucide="arrow-up-right"></i></div>
+                        <div class="gallery-content">
+                            <div class="gallery-text-wrapper">
+                                <h3>Meet And Greet</h3>
+                                <p>Open Conversations About Careers, Coding, and Real-World Engineering.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-card" onclick="openLightbox('https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=800', 'Tech Bootcamp', 'Intensive training session with industry experts.')">
+                        <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=800" alt="Bootcamp">
+                        <div class="gallery-overlay"></div>
+                        <div class="gallery-expand-btn"><i data-lucide="arrow-up-right"></i></div>
+                        <div class="gallery-content">
+                            <div class="gallery-text-wrapper">
+                                <h3>Tech Bootcamp</h3>
+                                <p>Intensive training session with industry experts.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-card" onclick="openLightbox('https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=800', 'Alumni Meet', 'Connecting past and present for a better future.')">
+                        <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=800" alt="Alumni Meet">
+                        <div class="gallery-overlay"></div>
+                        <div class="gallery-expand-btn"><i data-lucide="arrow-up-right"></i></div>
+                        <div class="gallery-content">
+                            <div class="gallery-text-wrapper">
+                                <h3>Alumni Meet</h3>
+                                <p>Connecting past and present for a better future.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-card" onclick="openLightbox('https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=800', 'Guest Lecture', 'Insights from top tech leaders.')">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=800" alt="Guest Lecture">
+                        <div class="gallery-overlay"></div>
+                        <div class="gallery-expand-btn"><i data-lucide="arrow-up-right"></i></div>
+                        <div class="gallery-content">
+                            <div class="gallery-text-wrapper">
+                                <h3>Guest Lecture</h3>
+                                <p>Insights from top tech leaders.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-card" onclick="openLightbox('https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=800', 'Code Review Session', 'Peer-to-peer learning and code optimization.')">
+                        <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=800" alt="Code Review">
+                        <div class="gallery-overlay"></div>
+                        <div class="gallery-expand-btn"><i data-lucide="arrow-up-right"></i></div>
+                        <div class="gallery-content">
+                            <div class="gallery-text-wrapper">
+                                <h3>Code Review Session</h3>
+                                <p>Peer-to-peer learning and code optimization.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Repeat for scroll -->
+                    <!-- Slide set 2 -->
+                    <div class="gallery-card" onclick="openLightbox('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=800', 'Hackathon 2025', '48 hours of non-stop coding and innovation.')">
+                        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=800" alt="Hackathon">
+                        <div class="gallery-overlay"></div>
+                        <div class="gallery-expand-btn"><i data-lucide="arrow-up-right"></i></div>
+                        <div class="gallery-content">
+                            <div class="gallery-text-wrapper">
+                                <h3>Hackathon 2025</h3>
+                                <p>48 hours of non-stop coding and innovation.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-card" onclick="openLightbox('https://images.unsplash.com/photo-1523580494863-6f3031224c94?q=80&w=800', 'Meet And Greet', 'Open Conversations About Careers, Coding, and Real-World Engineering.')">
+                        <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?q=80&w=800" alt="Meet and Greet">
+                        <div class="gallery-overlay"></div>
+                        <div class="gallery-expand-btn"><i data-lucide="arrow-up-right"></i></div>
+                        <div class="gallery-content">
+                            <div class="gallery-text-wrapper">
+                                <h3>Meet And Greet</h3>
+                                <p>Open Conversations About Careers, Coding, and Real-World Engineering.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-card" onclick="openLightbox('https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=800', 'Tech Bootcamp', 'Intensive training session with industry experts.')">
+                        <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=800" alt="Bootcamp">
+                        <div class="gallery-overlay"></div>
+                        <div class="gallery-expand-btn"><i data-lucide="arrow-up-right"></i></div>
+                        <div class="gallery-content">
+                            <div class="gallery-text-wrapper">
+                                <h3>Tech Bootcamp</h3>
+                                <p>Intensive training session with industry experts.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials-section">
+            <div class="test-light animate-pulse"></div>
+            <div class="testimonials-container">
+                <div class="test-text-side">
+                    <div class="badge-tag"><span>Success Stories</span></div>
+                    <h2 class="test-title">Don't Just Take <span class="text-gradient-orange">Our Word</span> For It.</h2>
+                    <p class="test-desc">
+                        Hear directly from our alumni who have successfully transitioned into high-paying tech careers. Their journey could be yours tomorrow.
+                    </p>
+                    <div class="alumni-rating">
+                        <div class="alumni-avatars">
+                            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=200" alt="">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200" alt="">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200" alt="">
+                        </div>
+                        <div class="rating-info">
+                            <div class="stars-row">
+                                <i data-lucide="star" class="fill-orange text-orange"></i>
+                                <i data-lucide="star" class="fill-orange text-orange"></i>
+                                <i data-lucide="star" class="fill-orange text-orange"></i>
+                                <i data-lucide="star" class="fill-orange text-orange"></i>
+                                <i data-lucide="star" class="fill-orange text-orange"></i>
+                            </div>
+                            <span>4.9/5 from 1000+ reviews</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="test-swiper-side">
+                    <!-- Testimonials Swiper Card Slider -->
+                    <div class="swiper test-swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide testimonial-card glass-panel">
+                                <div class="quote-bg-icon"><i data-lucide="quote"></i></div>
+                                <div class="test-user-header">
+                                    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=200" alt="Rahul" class="test-avatar">
+                                    <div>
+                                        <h4>Rahul Sharma</h4>
+                                        <p class="text-orange">SDE-1 at Amazon</p>
+                                    </div>
+                                </div>
+                                <p class="test-review">"The curriculum here is unparalleled. The transition from basics to advanced Gen-AI topics was so smooth. I cracked my dream job within 6 months!"</p>
+                            </div>
+                            <div class="swiper-slide testimonial-card glass-panel">
+                                <div class="quote-bg-icon"><i data-lucide="quote"></i></div>
+                                <div class="test-user-header">
+                                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200" alt="Priya" class="test-avatar">
+                                    <div>
+                                        <h4>Priya Patel</h4>
+                                        <p class="text-orange">Frontend Engineer at Google</p>
+                                    </div>
+                                </div>
+                                <p class="test-review">"Ajay Sir's mentorship completely changed my perspective on building scalable products. The mock interviews were a game changer."</p>
+                            </div>
+                            <div class="swiper-slide testimonial-card glass-panel">
+                                <div class="quote-bg-icon"><i data-lucide="quote"></i></div>
+                                <div class="test-user-header">
+                                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200" alt="Aman" class="test-avatar">
+                                    <div>
+                                        <h4>Aman Gupta</h4>
+                                        <p class="text-orange">Data Scientist at Meta</p>
+                                    </div>
+                                </div>
+                                <p class="test-review">"The focus on real-world projects rather than theoretical concepts is what makes Sukla Digital Academy stand out from the rest."</p>
+                            </div>
+                            <div class="swiper-slide testimonial-card glass-panel">
+                                <div class="quote-bg-icon"><i data-lucide="quote"></i></div>
+                                <div class="test-user-header">
+                                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200" alt="Sneha" class="test-avatar">
+                                    <div>
+                                        <h4>Sneha Reddy</h4>
+                                        <p class="text-orange">UI/UX Designer at Spotify</p>
+                                    </div>
+                                </div>
+                                <p class="test-review">"The bootcamp helped me build an incredible portfolio. The placement support is genuine and the community is extremely helpful."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="contact-light animate-pulse"></div>
+            <div class="contact-container">
+                <div class="section-heading centered">
+                    <h2 class="section-title">Let's <span class="text-gradient-orange">Talk Future.</span></h2>
+                    <p class="gallery-subtitle">Have a question? We'd love to hear from you.</p>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info-cards space-y-4">
+                        <div class="glass-panel info-card">
+                            <h3>Contact Information</h3>
+                            <div class="info-items-wrapper">
+                                <div class="info-item">
+                                    <div class="info-icon"><i data-lucide="phone"></i></div>
+                                    <div>
+                                        <p class="info-label">Call Us Directly</p>
+                                        <p class="info-value">+91 9406700991</p>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <div class="info-icon"><i data-lucide="mail"></i></div>
+                                    <div>
+                                        <p class="info-label">Email Address</p>
+                                        <p class="info-value">hello@sukladigital.com</p>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <div class="info-icon"><i data-lucide="map-pin"></i></div>
+                                    <div>
+                                        <p class="info-label">Location</p>
+                                        <p class="info-value">Chandori, Waraseoni, MP</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Socials -->
+                        <div class="socials-row">
+                            <a href="#" class="social-btn instagram"><i data-lucide="instagram"></i></a>
+                            <a href="#" class="social-btn facebook"><i data-lucide="facebook"></i></a>
+                            <a href="#" class="social-btn message"><i data-lucide="message-circle"></i></a>
+                        </div>
+                    </div>
+                    <div class="contact-form-wrapper">
+                        <form id="landingContactForm" class="contact-form glass-panel" onsubmit="handleContactSubmit(event)">
+                            <div class="form-gradient-border"></div>
+                            <h3>Send us a message</h3>
+                            <div class="form-inputs space-y-4">
+                                <input type="text" id="contactName" placeholder="Your Name" required class="form-input">
+                                <input type="email" id="contactEmail" placeholder="Your Email" required class="form-input">
+                                <textarea id="contactMessage" rows="4" placeholder="How can we help you?" required class="form-textarea"></textarea>
+                                <button type="submit" class="btn-submit-contact">
+                                    Send Message <i data-lucide="send"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-header-row">
+                    <div class="logo">
+                        <img src="logo.png" alt="Logo" class="logo-img">
+                        <span class="logo-text">SUKLA<span class="logo-accent">DIGITAL</span></span>
+                    </div>
+                    <div class="footer-socials">
+                        <a href="#" class="footer-social-link"><i data-lucide="globe"></i></a>
+                        <a href="#" class="footer-social-link"><i data-lucide="message-square"></i></a>
+                    </div>
+                </div>
+                <div class="footer-bottom-row">
+                    <p class="copy-text">&copy; 2026 Sukla Digital Academy. Engineered for the bold.</p>
+                    <button onclick="navigateTo('/admin')" class="admin-access-link">Admin Login Access</button>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- ==================== VIEW 2: ADMIN LOGIN ==================== -->
+    <div id="admin-login-view" class="app-view hidden">
+        <div class="admin-login-wrapper">
+            <div class="login-blobs">
+                <div class="login-blob blob-purple animate-pulse"></div>
+                <div class="login-blob blob-blue"></div>
+            </div>
+            
+            <div class="login-header-logo" onclick="navigateTo('/')">
+                <img src="logo.png" alt="Logo" class="logo-img">
+                <span class="logo-text">ADMIN<span class="text-purple">OS</span></span>
+            </div>
+
+            <div class="admin-login-card glass-panel">
+                <div class="admin-lock-icon-wrapper">
+                    <i data-lucide="lock"></i>
+                </div>
+                <h2>Authorized Access Only</h2>
+                <p>Enter your master credentials to continue.</p>
+
+                <form id="adminLoginForm" onsubmit="handleAdminLogin(event)" class="space-y-4">
+                    <div class="input-field-wrapper">
+                        <i data-lucide="user" class="input-icon-left"></i>
+                        <input type="email" id="adminEmail" placeholder="Admin Email" required class="form-input-auth">
+                    </div>
+                    <div class="input-field-wrapper">
+                        <i data-lucide="lock" class="input-icon-left"></i>
+                        <input type="password" id="adminPassword" placeholder="Admin Password" required class="form-input-auth">
+                    </div>
+                    <button type="submit" class="btn-submit-auth bg-purple-gradient">Authenticate</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== VIEW 3: STUDENT DASHBOARD ==================== -->
+    <div id="student-dashboard-view" class="app-view hidden">
+        <!-- Mobile Sidebar Toggle -->
+        <button class="dashboard-toggle-btn" onclick="toggleSidebar('student')" aria-label="Toggle Navigation">
+            <i data-lucide="menu"></i>
+        </button>
+        <!-- Mobile Sidebar Overlay -->
+        <div class="sidebar-overlay" id="student-sidebar-overlay" onclick="toggleSidebar('student')"></div>
+
+        <div class="dashboard-layout">
+            <!-- Sidebar -->
+            <div class="dashboard-sidebar">
+                <div class="sidebar-top">
+                    <div class="logo" onclick="navigateTo('/')">
+                        <img src="logo.png" alt="Logo" class="logo-img">
+                        <span class="logo-text">SUKLA<span class="logo-accent">DIGITAL</span></span>
+                    </div>
+                    <div class="user-sidebar-card glass-panel">
+                        <div class="user-avatar" id="studentAvatarLetter">S</div>
+                        <div class="user-meta">
+                            <p class="user-name" id="studentSidebarName">Student Name</p>
+                            <p class="user-role">Student</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sidebar-links-container">
+                    <button onclick="switchStudentTab('overview')" class="sidebar-link active" id="student-link-overview">
+                        <div class="link-left"><i data-lucide="layout-dashboard"></i><span>Overview</span></div>
+                    </button>
+                    <button onclick="switchStudentTab('explore')" class="sidebar-link" id="student-link-explore">
+                        <div class="link-left"><i data-lucide="sparkles"></i><span>Pro Courses</span></div>
+                    </button>
+                    <button onclick="switchStudentTab('live')" class="sidebar-link" id="student-link-live">
+                        <div class="link-left"><i data-lucide="video"></i><span>Live Classes</span></div>
+                        <i data-lucide="lock" class="sidebar-lock-icon"></i>
+                    </button>
+                    <button onclick="switchStudentTab('recorded')" class="sidebar-link" id="student-link-recorded">
+                        <div class="link-left"><i data-lucide="play-circle"></i><span>Lectures</span></div>
+                        <i data-lucide="lock" class="sidebar-lock-icon"></i>
+                    </button>
+                    <button onclick="switchStudentTab('assignments')" class="sidebar-link" id="student-link-assignments">
+                        <div class="link-left"><i data-lucide="clipboard-list"></i><span>Assignments</span></div>
+                        <i data-lucide="lock" class="sidebar-lock-icon"></i>
+                    </button>
+                    <button onclick="switchStudentTab('notes')" class="sidebar-link" id="student-link-notes">
+                        <div class="link-left"><i data-lucide="file-text"></i><span>Notes & PDFs</span></div>
+                        <i data-lucide="lock" class="sidebar-lock-icon"></i>
+                    </button>
+                    <button onclick="switchStudentTab('ai')" class="sidebar-link" id="student-link-ai">
+                        <div class="link-left"><i data-lucide="cpu"></i><span>AI Assistant</span></div>
+                        <i data-lucide="lock" class="sidebar-lock-icon"></i>
+                    </button>
+                    <button onclick="switchStudentTab('certificates')" class="sidebar-link" id="student-link-certificates">
+                        <div class="link-left"><i data-lucide="graduation-cap"></i><span>Certificates</span></div>
+                        <i data-lucide="lock" class="sidebar-lock-icon"></i>
+                    </button>
+                    <button onclick="switchStudentTab('billing')" class="sidebar-link" id="student-link-billing">
+                        <div class="link-left"><i data-lucide="receipt"></i><span>Billing History</span></div>
+                    </button>
+                    <button onclick="switchStudentTab('notices')" class="sidebar-link" id="student-link-notices">
+                        <div class="link-left"><i data-lucide="bell"></i><span>Notices</span></div>
+                    </button>
+                </div>
+
+                <div class="sidebar-footer">
+                    <button class="btn-logout-sidebar" onclick="handleLogout()">
+                        <i data-lucide="log-out"></i> Logout
+                    </button>
+                </div>
+            </div>
+
+            <!-- Content Area -->
+            <div class="dashboard-content">
+                <div class="dashboard-lights">
+                    <div class="light-orb light-orange opacity-10"></div>
+                </div>
+
+                <!-- Tabs Area -->
+                <div class="dashboard-tab-panel">
+                    
+                    <!-- TAB: OVERVIEW -->
+                    <div id="student-tab-overview" class="student-tab-content active-tab">
+                        <div class="tab-header">
+                            <h1>Dashboard</h1>
+                            <p>Track your learning progress and upcoming schedules.</p>
+                        </div>
+
+                        <!-- Locked Warning Banner -->
+                        <div id="student-locked-banner" class="locked-banner glass-panel hidden">
+                            <div class="banner-icon-bg"><i data-lucide="crown"></i></div>
+                            <div class="banner-body">
+                                <div class="badge-tag-red">Action Required</div>
+                                <h2>Unlock Your Premium Learning Experience</h2>
+                                <p>You currently have restricted access. Purchase a premium course to unlock Live Classes, Recorded Lectures, AI Assistant, and Placement Support.</p>
+                                <button class="btn-unlock-banner" onclick="switchStudentTab('explore')">
+                                    Explore Courses <i data-lucide="sparkles"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Statistics Grid (Only visible if enrolled) -->
+                        <div id="student-stats-grid" class="stats-counter-grid mb-12">
+                            <div class="dashboard-stat-card glass-panel border-orange-hover">
+                                <div class="stat-card-icon bg-orange-dim"><i data-lucide="book"></i></div>
+                                <p class="stat-card-label">Enrolled Courses</p>
+                                <h2 class="stat-card-val" id="studentStatCourses">0</h2>
+                            </div>
+                            <div class="dashboard-stat-card glass-panel border-blue-hover">
+                                <div class="stat-card-icon bg-blue-dim"><i data-lucide="timer"></i></div>
+                                <p class="stat-card-label">Total Watch Time</p>
+                                <h2 class="stat-card-val" id="studentStatWatchTime">00:00:00</h2>
+                            </div>
+                            <div class="dashboard-stat-card glass-panel border-green-hover">
+                                <div class="stat-card-icon bg-green-dim"><i data-lucide="bar-chart-3"></i></div>
+                                <p class="stat-card-label">Overall Progress</p>
+                                <h2 class="stat-card-val" id="studentStatProgress">0%</h2>
+                            </div>
+                        </div>
+
+                        <!-- Widgets Row -->
+                        <div id="student-widgets-row" class="dashboard-widgets-grid">
+                            <div class="widget-box glass-panel">
+                                <h3>Upcoming Live Classes</h3>
+                                <div class="widget-empty-state">
+                                    <i data-lucide="video" class="empty-icon"></i>
+                                    <p>No upcoming classes scheduled yet.</p>
+                                </div>
+                            </div>
+                            <div class="widget-box glass-panel">
+                                <h3>Recent Assignments</h3>
+                                <div class="widget-empty-state">
+                                    <i data-lucide="clipboard-list" class="empty-icon"></i>
+                                    <p>You're all caught up!</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TAB: EXPLORE COURSES -->
+                    <div id="student-tab-explore" class="student-tab-content">
+                        <div class="tab-header">
+                            <h1>Pro Courses</h1>
+                            <p>Upgrade your skills with our industry-leading cohorts.</p>
+                        </div>
+                        <div id="student-courses-list" class="dashboard-courses-grid">
+                            <!-- Populated dynamically via API -->
+                        </div>
+                    </div>
+
+                    <!-- TAB: RECORDED LECTURES (LOCKED/UNLOCKED PLAYER) -->
+                    <div id="student-tab-recorded" class="student-tab-content">
+                        <div class="tab-header">
+                            <h1>Recorded Lectures</h1>
+                            <p>Watch previously recorded live sessions securely.</p>
+                        </div>
+
+                        <!-- Enrolled locked screen -->
+                        <div id="student-recorded-locked" class="dashboard-locked-screen glass-panel">
+                            <div class="locked-icon-wrapper"><i data-lucide="lock"></i></div>
+                            <h2>Lectures Locked</h2>
+                            <p>You need an active course subscription to access our DRM-protected lecture repository.</p>
+                            <button class="btn-primary" onclick="switchStudentTab('explore')">Purchase a Course</button>
+                        </div>
+
+                        <!-- Unlocked Player -->
+                        <div id="student-recorded-unlocked" class="student-player-area space-y-6 hidden">
+                            <div class="player-top-row glass-panel">
+                                <div>
+                                    <h3>Advanced React Hooks Masterclass</h3>
+                                    <p class="text-secondary">Batch 1 • Week 4</p>
+                                </div>
+                                <div class="watch-limit-badge" id="watchLimitBadge">
+                                    <i data-lucide="timer"></i>
+                                    <span id="watchLimitRemaining">05:00:00 left</span>
+                                </div>
+                            </div>
+
+                            <!-- DRM Player Container -->
+                            <div class="drm-player-container" id="drmPlayerContainer">
+                                <!-- Email Watermark -->
+                                <div class="drm-watermark" id="playerWatermark">student@sukla.com</div>
+
+                                <!-- Normal video state -->
+                                <div id="video-playing-state" class="video-interactive-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?q=80&w=1200" alt="Video cover" class="video-cover-img">
+                                    <div class="player-center-play">
+                                        <button class="btn-play-video" onclick="toggleVideoPlayback()">
+                                            <div id="play-icon-div" class="video-btn-graphics"><i data-lucide="play-circle"></i></div>
+                                            <div id="pause-icon-div" class="video-btn-graphics hidden"><span class="pause-bar"></span><span class="pause-bar"></span></div>
+                                        </button>
+                                    </div>
+                                    <div class="drm-floating-tag">
+                                        <i data-lucide="shield-alert"></i>
+                                        <span>DRM PROTECTED</span>
+                                    </div>
+                                </div>
+
+                                <!-- Limit Exceeded screen -->
+                                <div id="video-locked-state" class="player-exceeded-overlay hidden">
+                                    <div class="warning-icon-wrapper"><i data-lucide="alert-triangle"></i></div>
+                                    <h2>Watch Limit Exceeded</h2>
+                                    <p>You have reached the maximum 5-hour limit for this content to prevent piracy.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TAB: GENERIC TABS (Live, Assignments, Notes, AI, Certificates) -->
+                    <div id="student-tab-generic" class="student-tab-content">
+                        <div class="tab-header">
+                            <h1 id="genericTabTitle" class="capitalize">Module</h1>
+                        </div>
+                        <!-- Enrolled locked screen -->
+                        <div id="student-generic-locked" class="dashboard-locked-screen glass-panel">
+                            <div class="locked-icon-wrapper"><i data-lucide="lock"></i></div>
+                            <h2 id="genericTabLockedHeader">Module Locked</h2>
+                            <p>Purchase a premium course to unlock this module.</p>
+                            <button class="btn-primary" onclick="switchStudentTab('explore')">Explore Courses</button>
+                        </div>
+                        <!-- Enrolled unlocked screen -->
+                        <div id="student-generic-unlocked" class="dashboard-locked-screen glass-panel hidden">
+                            <div class="locked-icon-wrapper bg-orange-dim"><i data-lucide="sparkles" class="text-orange"></i></div>
+                            <h2 id="genericTabUnlockedHeader">Hub Unlocked</h2>
+                            <p>This section is fully unlocked. Content is being synced from the Admin Panel.</p>
+                        </div>
+                    </div>
+
+                    <!-- TAB: BILLING HISTORY -->
+                    <div id="student-tab-billing" class="student-tab-content">
+                        <div class="tab-header">
+                            <h1>Billing History</h1>
+                            <p>View your past transactions and download receipts.</p>
+                        </div>
+                        <div class="table-container glass-panel">
+                            <table class="dashboard-table">
+                                <thead>
+                                    <tr>
+                                        <th>Course Name</th>
+                                        <th>Date</th>
+                                        <th>Status</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="studentBillingTableBody">
+                                    <!-- Populated dynamically -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- TAB: STUDENT NOTICES -->
+                    <div id="student-tab-notices" class="student-tab-content">
+                        <div class="tab-header">
+                            <h1>Notice Board</h1>
+                            <p>Important announcements from Sukla Digital Academy.</p>
+                        </div>
+                        <div id="studentNoticesList" class="space-y-4">
+                            <!-- Populated dynamically -->
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== VIEW 4: ADMIN DASHBOARD ==================== -->
+    <div id="admin-dashboard-view" class="app-view hidden">
+        <!-- Mobile Sidebar Toggle -->
+        <button class="dashboard-toggle-btn" onclick="toggleSidebar('admin')" aria-label="Toggle Navigation">
+            <i data-lucide="menu"></i>
+        </button>
+        <!-- Mobile Sidebar Overlay -->
+        <div class="sidebar-overlay" id="admin-sidebar-overlay" onclick="toggleSidebar('admin')"></div>
+
+        <div class="dashboard-layout">
+            <!-- Sidebar -->
+            <div class="dashboard-sidebar">
+                <div class="sidebar-top">
+                    <div class="logo" onclick="navigateTo('/')">
+                        <img src="logo.png" alt="Logo" class="logo-img">
+                        <span class="logo-text">ADMIN<span class="text-purple">OS</span></span>
+                    </div>
+                    <div class="user-sidebar-card glass-panel">
+                        <div class="user-avatar bg-purple-gradient text-white">A</div>
+                        <div class="user-meta">
+                            <p class="user-name">Super Admin</p>
+                            <p class="user-role text-purple">Master Access</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sidebar-links-container">
+                    <button onclick="switchAdminTab('overview')" class="sidebar-link active" id="admin-link-overview">
+                        <div class="link-left"><i data-lucide="layout-dashboard"></i><span>Dashboard</span></div>
+                    </button>
+                    <button onclick="switchAdminTab('courses')" class="sidebar-link" id="admin-link-courses">
+                        <div class="link-left"><i data-lucide="book-open"></i><span>Course Management</span></div>
+                    </button>
+                    <button onclick="switchAdminTab('students')" class="sidebar-link" id="admin-link-students">
+                        <div class="link-left"><i data-lucide="users"></i><span>Student Management</span></div>
+                    </button>
+                    <button onclick="switchAdminTab('live')" class="sidebar-link" id="admin-link-live">
+                        <div class="link-left"><i data-lucide="video"></i><span>Live Classes</span></div>
+                    </button>
+                    <button onclick="switchAdminTab('lectures')" class="sidebar-link" id="admin-link-lectures">
+                        <div class="link-left"><i data-lucide="play"></i><span>Recorded Lectures</span></div>
+                    </button>
+                    <button onclick="switchAdminTab('assignments')" class="sidebar-link" id="admin-link-assignments">
+                        <div class="link-left"><i data-lucide="layers"></i><span>Assignments</span></div>
+                    </button>
+                    <button onclick="switchAdminTab('notices')" class="sidebar-link" id="admin-link-notices">
+                        <div class="link-left"><i data-lucide="bell"></i><span>Notices & Updates</span></div>
+                    </button>
+                    <button onclick="switchAdminTab('cms')" class="sidebar-link" id="admin-link-cms">
+                        <div class="link-left"><i data-lucide="globe"></i><span>CMS / Website</span></div>
+                    </button>
+                    <button onclick="switchAdminTab('analytics')" class="sidebar-link" id="admin-link-analytics">
+                        <div class="link-left"><i data-lucide="line-chart"></i><span>Analytics</span></div>
+                    </button>
+                    <button onclick="switchAdminTab('settings')" class="sidebar-link" id="admin-link-settings">
+                        <div class="link-left"><i data-lucide="settings"></i><span>Admin Settings</span></div>
+                    </button>
+                </div>
+
+                <div class="sidebar-footer">
+                    <button class="btn-logout-sidebar admin-logout-btn" onclick="handleLogout()">
+                        <i data-lucide="log-out"></i> Secure Logout
+                    </button>
+                </div>
+            </div>
+
+            <!-- Content Area -->
+            <div class="dashboard-content">
+                <div class="dashboard-lights">
+                    <div class="light-orb light-purple opacity-10"></div>
+                </div>
+
+                <div class="dashboard-tab-panel">
+                    
+                    <!-- TAB: OVERVIEW -->
+                    <div id="admin-tab-overview" class="admin-tab-content active-tab">
+                        <div class="tab-header-row mb-8">
+                            <div class="tab-header">
+                                <h1>Master Dashboard</h1>
+                                <p>Complete oversight of Sukla Digital Academy.</p>
+                            </div>
+                            <div class="live-status-badge glass-panel">
+                                <span>Live Status:</span>
+                                <span class="status-active">All Systems Operational</span>
+                            </div>
+                        </div>
+
+                        <!-- Stats Cards -->
+                        <div class="stats-counter-grid grid-cols-4 mb-10">
+                            <div class="dashboard-stat-card glass-panel border-purple-hover">
+                                <p class="stat-card-label">Total Students</p>
+                                <h2 class="stat-card-val" id="adminStatStudents">0</h2>
+                                <i data-lucide="users" class="stat-card-bg-icon"></i>
+                            </div>
+                            <div class="dashboard-stat-card glass-panel border-green-hover">
+                                <p class="stat-card-label">Total Revenue</p>
+                                <h2 class="stat-card-val text-green" id="adminStatRevenue">₹0</h2>
+                                <i data-lucide="credit-card" class="stat-card-bg-icon"></i>
+                            </div>
+                            <div class="dashboard-stat-card glass-panel border-orange-hover">
+                                <p class="stat-card-label">Active Courses</p>
+                                <h2 class="stat-card-val" id="adminStatCourses">0</h2>
+                                <i data-lucide="book-open" class="stat-card-bg-icon"></i>
+                            </div>
+                            <div class="dashboard-stat-card glass-panel border-blue-hover">
+                                <p class="stat-card-label">Total Batches</p>
+                                <h2 class="stat-card-val" id="adminStatBatches">4</h2>
+                                <i data-lucide="layers" class="stat-card-bg-icon"></i>
+                            </div>
+                        </div>
+
+                        <!-- Widgets Row -->
+                        <div class="dashboard-widgets-grid two-three-ratio">
+                            <div class="widget-box glass-panel col-span-2">
+                                <h3>Recent Enrollments</h3>
+                                <div class="table-container-minimal mt-4">
+                                    <table class="dashboard-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Student Email</th>
+                                                <th>Course</th>
+                                                <th>Date</th>
+                                                <th>Status</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="adminRecentEnrollmentsBody">
+                                            <!-- Dynamically filled -->
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                            <div class="widget-box glass-panel">
+                                <h3>System Alerts</h3>
+                                <div class="space-y-4 mt-6">
+                                    <div class="alert-item alert-yellow">
+                                        <div class="alert-title">Low Storage</div>
+                                        <div class="alert-desc">Video server storage is at 85% capacity.</div>
+                                    </div>
+                                    <div class="alert-item alert-purple">
+                                        <div class="alert-title">Update Available</div>
+                                        <div class="alert-desc">New CMS version 2.4.1 is ready to install.</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TAB: COURSE MANAGEMENT -->
+                    <div id="admin-tab-courses" class="admin-tab-content">
+                        <div class="tab-header-row mb-10">
+                            <div class="tab-header">
+                                <h1>Course Management</h1>
+                                <p>Add, edit, and control pricing dynamically.</p>
+                            </div>
+                            <button class="btn-primary bg-purple-gradient" onclick="toggleAddCourseForm()">
+                                <i data-lucide="plus"></i> Add New Course
+                            </button>
+                        </div>
+
+                        <!-- Add Course Drawer Form (collapsible) -->
+                        <div id="adminAddCourseFormContainer" class="admin-form-container glass-panel hidden">
+                            <div class="form-colored-top border-purple"></div>
+                            <h3>Create New Course</h3>
+                            <form id="adminCreateCourseForm" onsubmit="handleCreateCourse(event)" class="mt-6">
+                                <div class="grid grid-cols-2 gap-6 mb-6">
+                                    <div class="form-group">
+                                        <label>Course Title *</label>
+                                        <input type="text" id="newCourseTitle" placeholder="e.g. Master React JS" required class="form-input">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Mentor Name</label>
+                                        <input type="text" id="newCourseMentor" placeholder="Ajay Sir" class="form-input">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Duration *</label>
+                                        <input type="text" id="newCourseDuration" placeholder="6 Months" required class="form-input">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Category</label>
+                                        <input type="text" id="newCourseCategory" placeholder="Web Development" class="form-input">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Selling Price (₹) *</label>
+                                        <input type="number" id="newCoursePrice" placeholder="4999" required class="form-input">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Original Price (₹)</label>
+                                        <input type="number" id="newCourseOriginalPrice" placeholder="9999" class="form-input">
+                                    </div>
+                                    <div class="form-group col-span-2">
+                                        <label>Description *</label>
+                                        <textarea id="newCourseDesc" rows="3" placeholder="Course overview details..." required class="form-textarea"></textarea>
+                                    </div>
+                                </div>
+                                <div class="form-actions-row">
+                                    <button type="button" class="btn-cancel" onclick="toggleAddCourseForm()">Cancel</button>
+                                    <button type="submit" class="btn-submit-auth bg-purple-gradient btn-width-auto">Publish Course</button>
+                                </div>
+                            </form>
+                        </div>
+
+                        <!-- Courses List Grid -->
+                        <div id="adminCoursesGrid" class="dashboard-courses-grid">
+                            <!-- Populated dynamically -->
+                        </div>
+                    </div>
+
+                    <!-- TAB: STUDENT MANAGEMENT -->
+                    <div id="admin-tab-students" class="admin-tab-content">
+                        <div class="tab-header">
+                            <h1>Student Management</h1>
+                            <p>View registered student accounts and course access permissions.</p>
+                        </div>
+                        <div class="table-container glass-panel mt-8">
+                            <table class="dashboard-table">
+                                <thead>
+                                    <tr>
+                                        <th>Name</th>
+                                        <th>Email</th>
+                                        <th>Phone</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="adminStudentsTableBody">
+                                    <!-- Populated dynamically -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- TAB: LIVE CLASSES -->
+                    <div id="admin-tab-live" class="admin-tab-content">
+                        <div class="tab-header">
+                            <h1>Schedule Live Classes</h1>
+                            <p>Manage Zoom/Google Meet links and notify batches.</p>
+                        </div>
+                        <div class="dashboard-locked-screen glass-panel mt-8">
+                            <div class="locked-icon-wrapper text-purple"><i data-lucide="calendar"></i></div>
+                            <h2>Zoom Integration Required</h2>
+                            <p>Connect your Zoom or Google Meet API keys in Settings to start scheduling automated live sessions.</p>
+                            <button class="btn-primary bg-purple-gradient">Connect Accounts</button>
+                        </div>
+                    </div>
+
+                    <!-- TAB: RECORDED LECTURES (ADMIN) -->
+                    <div id="admin-tab-lectures" class="admin-tab-content">
+                        <div class="tab-header">
+                            <h1>Recorded Lectures</h1>
+                            <p>Manage lecture videos and stream permissions.</p>
+                        </div>
+                        <div class="dashboard-locked-screen glass-panel mt-8">
+                            <div class="locked-icon-wrapper text-purple"><i data-lucide="play"></i></div>
+                            <h2>Lectures Module</h2>
+                            <p>This module is currently being configured. Upload directories will be connected dynamically.</p>
+                        </div>
+                    </div>
+
+                    <!-- TAB: NOTICES & ANNOUNCEMENTS (ADMIN) -->
+                    <div id="admin-tab-notices" class="admin-tab-content">
+                        <div class="tab-header">
+                            <h1>Notices & Updates</h1>
+                            <p>Send batch-wise announcements instantly.</p>
+                        </div>
+                        <div class="dashboard-widgets-grid mt-8">
+                            <div class="widget-box glass-panel">
+                                <h3>Create Announcement</h3>
+                                <form id="adminNoticeForm" onsubmit="handlePostNotice(event)" class="space-y-4 mt-6">
+                                    <input type="text" id="noticeSubject" placeholder="Subject/Title" required class="form-input">
+                                    <textarea id="noticeBody" rows="5" placeholder="Write your announcement here..." required class="form-textarea"></textarea>
+                                    <button type="submit" class="btn-submit-auth bg-purple-gradient">
+                                        <i data-lucide="send"></i> Push to Student Dashboard
+                                    </button>
+                                </form>
+                            </div>
+                            <div class="widget-box glass-panel">
+                                <h3>Recent Broadcasts</h3>
+                                <div id="adminRecentNoticesList" class="space-y-4 mt-6">
+                                    <!-- Populated dynamically -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TAB: CMS -->
+                    <div id="admin-tab-cms" class="admin-tab-content">
+                        <div class="tab-header">
+                            <h1>CMS / Website Control</h1>
+                            <p>Dynamically edit landing page content without touching code.</p>
+                        </div>
+                        <div class="dashboard-courses-grid mt-8">
+                            <div class="cms-option-card glass-panel group">
+                                <div class="cms-icon"><i data-lucide="edit-3"></i></div>
+                                <h3>Hero Section</h3>
+                                <p>Click to edit copy, images, and layout settings.</p>
+                            </div>
+                            <div class="cms-option-card glass-panel group">
+                                <div class="cms-icon"><i data-lucide="edit-3"></i></div>
+                                <h3>Testimonials</h3>
+                                <p>Click to edit copy, images, and layout settings.</p>
+                            </div>
+                            <div class="cms-option-card glass-panel group">
+                                <div class="cms-icon"><i data-lucide="edit-3"></i></div>
+                                <h3>Stats Grid</h3>
+                                <p>Click to edit copy, images, and layout settings.</p>
+                            </div>
+                            <div class="cms-option-card glass-panel group">
+                                <div class="cms-icon"><i data-lucide="edit-3"></i></div>
+                                <h3>Contact Info</h3>
+                                <p>Click to edit copy, images, and layout settings.</p>
+                            </div>
+                            <div class="cms-option-card glass-panel group">
+                                <div class="cms-icon"><i data-lucide="edit-3"></i></div>
+                                <h3>Founder Details</h3>
+                                <p>Click to edit copy, images, and layout settings.</p>
+                            </div>
+                            <div class="cms-option-card glass-panel group">
+                                <div class="cms-icon"><i data-lucide="edit-3"></i></div>
+                                <h3>Gallery Images</h3>
+                                <p>Click to edit copy, images, and layout settings.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- OTHER PLACEHOLDERS (Assignments, Analytics, Settings) -->
+                    <div id="admin-tab-generic" class="admin-tab-content">
+                        <div class="tab-header">
+                            <h1 id="adminGenericTabTitle" class="capitalize">Module</h1>
+                        </div>
+                        <div class="dashboard-locked-screen glass-panel mt-8">
+                            <div class="locked-icon-wrapper"><i data-lucide="globe"></i></div>
+                            <h2 id="adminGenericTabHeader">Generic Module</h2>
+                            <p>This module is currently being configured. It will be connected dynamically to the frontend.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== FRONTEND MODALS ==================== -->
+
+    <!-- Landing Page Auth Modal (Login / Signup) -->
+    <div id="authModal" class="modal-overlay hidden">
+        <div class="modal-click-barrier" onclick="closeAuthModal()"></div>
+        <div class="modal-box glass-panel animate-scale">
+            <button class="modal-close" onclick="closeAuthModal()">&times;</button>
+            <div class="modal-icon-header">
+                <i data-lucide="lock"></i>
+            </div>
+            <h2 id="authModalTitle">Welcome Back</h2>
+            <form id="authForm" onsubmit="handleAuthSubmit(event)" class="space-y-4">
+                <div class="input-field-wrapper hidden" id="signupNameWrapper">
+                    <i data-lucide="user" class="input-icon-left"></i>
+                    <input type="text" id="authName" placeholder="Full Name" class="form-input-auth">
+                </div>
+                <div class="input-field-wrapper hidden" id="signupPhoneWrapper">
+                    <i data-lucide="phone" class="input-icon-left"></i>
+                    <input type="tel" id="authPhone" placeholder="Phone Number" class="form-input-auth">
+                </div>
+                <div class="input-field-wrapper">
+                    <i data-lucide="mail" class="input-icon-left"></i>
+                    <input type="email" id="authEmail" placeholder="Email Address" required class="form-input-auth">
+                </div>
+                <div class="input-field-wrapper">
+                    <i data-lucide="lock" class="input-icon-left"></i>
+                    <input type="password" id="authPassword" placeholder="Password" required class="form-input-auth">
+                </div>
+                <button type="submit" id="authSubmitBtn" class="btn-submit-auth">Sign In</button>
+            </form>
+            <div class="modal-toggle-row">
+                <span id="authToggleText">New here? </span>
+                <button onclick="toggleAuthModalMode()" class="toggle-link-btn" id="authToggleBtn">Create Account</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Course Details Modal -->
+    <div id="courseDetailsModal" class="modal-overlay hidden">
+        <div class="modal-click-barrier" onclick="closeCourseDetailsModal()"></div>
+        <div class="modal-box course-detail-box glass-panel animate-scale">
+            <button class="modal-close" onclick="closeCourseDetailsModal()">&times;</button>
+            <div class="course-detail-flex">
+                <div class="course-detail-img-side" id="courseDetailImage" style="background-image: url('')">
+                    <div class="detail-img-overlay"></div>
+                </div>
+                <div class="course-detail-info-side">
+                    <div class="badge-tag">Premium Course</div>
+                    <h2 id="courseDetailTitle">Course Title</h2>
+                    <p id="courseDetailDesc">Course description goes here.</p>
+                    
+                    <div class="course-detail-grid">
+                        <div class="detail-grid-item">
+                            <i data-lucide="clock" class="text-orange"></i>
+                            <div>
+                                <span class="item-val" id="courseDetailDuration">7 Months</span>
+                                <span class="item-lbl">Duration</span>
+                            </div>
+                        </div>
+                        <div class="detail-grid-item">
+                            <i data-lucide="award" class="text-blue"></i>
+                            <div>
+                                <span class="item-val">Yes</span>
+                                <span class="item-lbl">Certificate</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="course-detail-enroll-footer">
+                        <div class="price-block">
+                            <span class="price-original" id="courseDetailOriginalPrice">Rs. 17,998</span>
+                            <span class="price-current text-gradient-orange" id="courseDetailPrice">Rs. 8,999</span>
+                        </div>
+                        <button class="btn-enroll-action" id="courseDetailEnrollBtn">Enroll Now &rarr;</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Lightbox Modal -->
+    <div id="galleryLightboxModal" class="modal-overlay lightbox-overlay hidden" onclick="closeLightboxModal()">
+        <button class="modal-close lightbox-close" onclick="closeLightboxModal()">&times;</button>
+        <div class="lightbox-container" onclick="event.stopPropagation()">
+            <img src="" id="lightboxImg" class="lightbox-img" alt="Enlarged view">
+            <div class="lightbox-info glass-panel">
+                <h3 id="lightboxTitle">Title</h3>
+                <p id="lightboxDesc">Description</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Payment Processing Loader -->
+    <div id="paymentLoader" class="loader-overlay hidden">
+        <div class="loader-spinner"></div>
+        <h2>Processing Payment...</h2>
+        <p>Please do not close this window.</p>
+    </div>
+
+    <!-- Payment Success Modal -->
+    <div id="paymentSuccessModal" class="loader-overlay hidden">
+        <div class="payment-success-card animate-scale">
+            <div class="success-icon-wrapper"><i data-lucide="check-circle-2"></i></div>
+            <h2>Payment Successful!</h2>
+            <p>Welcome to Sukla Digital Academy Premium.</p>
+            <button class="btn-success-close">Unlocking Dashboard...</button>
+        </div>
+    </div>
+
+    <!-- Swiper JS (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- GSAP (CDN) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <!-- Lucide Icons (CDN) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Main JS -->
+    <script src="script.js"></script>
+</body>
+</html>
